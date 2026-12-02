@@ -56,13 +56,8 @@
     <?php endif; ?>
 
     <section class="card">
-      <h2>About this application</h2>
-      <p>This portal is the entry point for my Lab 09 travel photo application. The photos and
-         their details (description, location, date and file name) are stored in a MySQL database
-         on the departmental <strong>webdev</strong> server and displayed with PHP using procedural
-         <code>mysqli_</code> queries. This landing page itself is served by the
-         <strong>FlightPHP</strong> micro-framework on external hosting. Pick a sub-task below to open it.</p>
-      <p><small>Note: the webdev server is only reachable on campus or through the CS VPN.</small></p>
+      <h2>About</h2>
+      <p>A travel photo app built with PHP and MySQL for Lab 09. Pick a problem below to open it.</p>
     </section>
 
     <section class="tasks">
