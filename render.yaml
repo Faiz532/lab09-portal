@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: lab09-portal
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true

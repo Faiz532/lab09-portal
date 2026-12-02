@@ -1,0 +1,8 @@
+{
+  "name": "fprasla/lab09-portal",
+  "description": "CPS530 Lab 09 landing portal (FlightPHP)",
+  "require": {
+    "php": ">=7.4",
+    "flightphp/core": "^3.0"
+  }
+}
